@@ -1,6 +1,6 @@
 # AnimesFHD — Aniyomi / Anikku extension
 
-Official extension repository for [AnimesFHD](https://animesfhd.net), a Brazilian Portuguese (pt-BR)
+Official extension repository for [AnimesFHD](https://animesfhd.org), a Brazilian Portuguese (pt-BR)
 anime site with subtitled and dubbed episodes.
 
 ## How to add (English)
@@ -22,7 +22,7 @@ Then go to **Browse → Extensions** and install **AnimesFHD**. If the source do
 
 # AnimesFHD — extensão para Aniyomi / Anikku (Português)
 
-Repositório oficial da extensão do [AnimesFHD](https://animesfhd.net) (animes legendados e dublados em PT-BR).
+Repositório oficial da extensão do [AnimesFHD](https://animesfhd.org) (animes legendados e dublados em PT-BR).
 
 ## Como adicionar
 
